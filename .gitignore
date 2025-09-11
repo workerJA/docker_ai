@@ -48,4 +48,8 @@ temp/
 .ipynb_checkpoints
 
 # Docker
+
+# Auto-commit
+auto_commit.log
+*.service
 .dockerignore
