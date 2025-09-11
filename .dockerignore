@@ -1,0 +1,41 @@
+# Pliki Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logi
+*.log
+logs/
+
+# Dane tymczasowe
+tmp/
+temp/
+.cache/
+
+# Modele ML (mogą być duże)
+models/
+checkpoints/
+
+# Dokumentacja
+*.md
+docs/
