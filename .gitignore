@@ -1,8 +1,3 @@
-# Environment variables
-.env
-.env.local
-.env.production
-
 # Virtual environment
 venv/
 env/
@@ -54,7 +49,36 @@ temp/
 
 # Docker
 
+# Legal documents and sensitive files
+prok akta fin 082025/
+*.pdf
+legal_*/
+confidential/
+private/
+
+# Environment files
+.env
+.env.local
+.env.production
+
 # Auto-commit
 auto_commit.log
 *.service
+
+# Large data files
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache and temp
+.cache/
+tmp/
+temp/
+
 .dockerignore

@@ -1,0 +1,66 @@
+ARKUSZ WZORCOWY - RAPORT PRZETWARZANIA
+==================================================
+
+Data: 2025-09-12 03:37:19
+Przetworzonych dokumentów: 5
+
+
+Dokument BATES #1:
+  Tom: 1, Strona: 1
+  Sygnatura: II K 123/24
+  Poprawa tekstu: 33 -> 33 znaków
+  Jakość OCR: 50/100
+  Znalezione elementy:
+    - Daty: 0
+    - Sygnatury: 0
+    - Osoby: 0
+    - Typ dokumentu: nieznany
+
+Dokument BATES #2:
+  Tom: 1, Strona: 6
+  Sygnatura: brak
+  Poprawa tekstu: 5659 -> 5656 znaków
+  Jakość OCR: 100/100
+  Znalezione elementy:
+    - Daty: 7
+    - Sygnatury: 0
+    - Osoby: 10
+    - Typ dokumentu: protokół
+
+Dokument BATES #3:
+  Tom: 1, Strona: 7
+  Sygnatura: brak
+  Poprawa tekstu: 5674 -> 5672 znaków
+  Jakość OCR: 95/100
+  Znalezione elementy:
+    - Daty: 7
+    - Sygnatury: 0
+    - Osoby: 10
+    - Typ dokumentu: protokół
+
+Dokument BATES #4:
+  Tom: 1, Strona: 8
+  Sygnatura: brak
+  Poprawa tekstu: 5876 -> 5861 znaków
+  Jakość OCR: 100/100
+  Znalezione elementy:
+    - Daty: 3
+    - Sygnatury: 0
+    - Osoby: 10
+    - Typ dokumentu: protokół
+
+Dokument BATES #5:
+  Tom: 1, Strona: 9
+  Sygnatura: brak
+  Poprawa tekstu: 5660 -> 5640 znaków
+  Jakość OCR: 100/100
+  Znalezione elementy:
+    - Daty: 4
+    - Sygnatury: 0
+    - Osoby: 10
+    - Typ dokumentu: protokół
+
+==================================================
+PODSUMOWANIE:
+  Dokumenty z poprawioną jakością: 0/5
+  Średnia jakość OCR: 89.0/100

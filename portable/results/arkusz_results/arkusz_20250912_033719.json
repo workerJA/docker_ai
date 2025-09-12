@@ -1,0 +1,281 @@
+[
+  {
+    "document_id": 1,
+    "tom": 1,
+    "strona_pdf": 1,
+    "sygnatura_sprawy": "II K 123/24",
+    "original_length": 33,
+    "improved_length": 33,
+    "original_ocr_quality": "dobra",
+    "improved_text": "Protokol przesluchania swiadka...",
+    "ai_model_1": {
+      "model": "entity_extractor",
+      "timestamp": "2025-09-12T03:37:19.333239",
+      "entities": {
+        "dates": [],
+        "case_numbers": [],
+        "persons": [],
+        "legal_articles": [],
+        "document_type": "nieznany"
+      }
+    },
+    "ai_model_2": {
+      "model": "content_analyzer",
+      "timestamp": "2025-09-12T03:37:19.336974",
+      "metrics": {
+        "length": 33,
+        "word_count": 3,
+        "sentence_count": 3,
+        "ocr_quality_score": 50,
+        "content_categories": [],
+        "key_phrases": []
+      },
+      "summary": "Brak wystarczającej treści"
+    },
+    "processing_time": "2025-09-12T03:37:19.337883"
+  },
+  {
+    "document_id": 2,
+    "tom": 1,
+    "strona_pdf": 6,
+    "sygnatura_sprawy": null,
+    "original_length": 5659,
+    "improved_length": 5656,
+    "original_ocr_quality": null,
+    "improved_text": "{\"BATES_NR\": \"BATES #000002\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"6\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Przesłuchanie oraz ko ia w charakterze świadka\", \"Opis_Dokumentu\": \"Protokół przesłuchania: oraz ko ia\", \"Sygnatura_sprawy\": \"RP li 9 2018\", \"Przepisy_Prawne\": \"art. 258 1 kk; art. 258 1 kk 1 in11e 1; 1 kk\", \"Osoby\": \"oraz ko ia\", \"Kontekst_Zdarzenia\": \"świadek\", \"Firma_Instytucja\": \"Prokuratura Regionalna, KWP we\", \"Dowody_Na_Stronie\": \"dokumenty w\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 6] Uzupełnić datę → sprawdzić oryginał Tom 1 str. 6\", \"Frazy_do_indeksacji\": \"oraz ko ia\", \"Tresc_strony\": \"Prokuratura Regionalna wa Wrodawlu 2V doSIIJlf Prm!;ixm A F 50-020 Wroclaw, ul. Piłsudskiego 76 78 -6- RP li Ds. 9.2018 PRZEGLĄD AKT Tomi Przeciwko: Piotrowi Janus 1 inn,m ode rzan,n, o J n z art. 258 1 kk 1 in11e 1.p. nazwa dokumentu 1. Pismo z dnia 27.06.2018 roku Prokuratury Okręgowej we Wrocławiu d",
+    "ai_model_1": {
+      "model": "entity_extractor",
+      "timestamp": "2025-09-12T03:37:19.340214",
+      "entities": {
+        "dates": [
+          "27.06.2018",
+          "23.09.2016",
+          "71 33 0680",
+          "2025-09-03",
+          "26.10.2016",
+          "30.09.2016",
+          "20.09.2016"
+        ],
+        "case_numbers": [],
+        "persons": [
+          "Prokuratury Regionalnej",
+          "Ewa Kania",
+          "Nr Batesa",
+          "Prokuratura Regionalna",
+          "Ewy Kania",
+          "Dyrektora Izby",
+          "Tomi Przeciwko",
+          "Przestępczości Finansowo",
+          "Danuty Wiśniewskiej",
+          "Prokuraturo Reglonelna"
+        ],
+        "legal_articles": [
+          "art. 258"
+        ],
+        "document_type": "protokół"
+      }
+    },
+    "ai_model_2": {
+      "model": "content_analyzer",
+      "timestamp": "2025-09-12T03:37:19.342337",
+      "metrics": {
+        "length": 5656,
+        "word_count": 609,
+        "sentence_count": 90,
+        "ocr_quality_score": 100,
+        "content_categories": [
+          "zeznania_świadka",
+          "materiał_dowodowy",
+          "postanowienie_sądu",
+          "wyrok"
+        ],
+        "key_phrases": []
+      },
+      "summary": "{\"BATES_NR\": \"BATES #000002\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"6\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Przesłuchanie oraz ko ia w charakterze świadka\", \"Opis_Dokumentu\": \"Protokół przesłuchania: oraz ko ia\", \"Sygnatura_sprawy\": \"RP li 9 2018\", \"Przepisy_Prawne\": \"art. 258 1 kk 1 in11e 1; 1 kk\", \"Osoby\": \"oraz ko ia\", \"Kontekst_Zdarzenia\": \"świadek\", \"Firma_Instytucja\": \"Prokuratura Regionalna, KWP we\", \"Dowody_Na_Stronie\": \"dokumenty w\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 6] Uzupełnić datę → sprawdzić oryginał Tom 1 str."
+    },
+    "processing_time": "2025-09-12T03:37:19.343693"
+  },
+  {
+    "document_id": 3,
+    "tom": 1,
+    "strona_pdf": 7,
+    "sygnatura_sprawy": null,
+    "original_length": 5674,
+    "improved_length": 5672,
+    "original_ocr_quality": null,
+    "improved_text": "{\"BATES_NR\": \"BATES #000003\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"7\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [2/3] [1/3]\", \"Opis_Czynnosci\": \"Protokół czynności procesowej\", \"Opis_Dokumentu\": \"Protokół przesłuchania świadka\", \"Przepisy_Prawne\": \"BRAK\", \"Osoby\": \"Urszulę Mulską, Urszula Mulską - Galwa, Pisma Prokuratury, Urzcdu Skarbowego, Naczelnika Urzędu\", \"Kontekst_Zdarzenia\": \"świadek\", \"Dowody_Na_Stronie\": \"Protokół przesłuchania\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu; Protokół bez sygnatury sprawy\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 7] Uzupełnić datę → sprawdzić oryginał Tom 1 str. 7 | Ustalić sygnaturę → sprawdzić okładkę akt lub protokół wszczęcia\", \"Frazy_do_indeksacji\": \"Urszulę Mulską; Urszula Mulską - Galwa; Pisma Prokuratury; Urzcdu Skarbowego; Naczelnika Urzędu\", \"Tresc_strony\": \"23. Odtajniony z dnia 14.11.2016r. raport z analizy połączeń telefonicznych 106- 123 24. Odtajniony z dnia 14.11.2016r. raport z analizy komunikatów wraz 124- lJBA 25. P",
+    "ai_model_1": {
+      "model": "entity_extractor",
+      "timestamp": "2025-09-12T03:37:19.345958",
+      "entities": {
+        "dates": [
+          "24.03.2017",
+          "14.11.2016",
+          "3.02.2017",
+          "23.03.2017",
+          "26.02.2016",
+          "71 33 0680",
+          "2025-09-03"
+        ],
+        "case_numbers": [],
+        "persons": [
+          "Naczelnika Urzędu",
+          "Nr Batesa",
+          "Pisma Prokuratury",
+          "Urszula Mulską",
+          "Przestępczości Finansowo",
+          "Prokuraturo Reglonelna",
+          "Piotrowi Janus",
+          "Skarbowego Wrocław",
+          "Urszulę Mulską",
+          "Prokuratury Okręgowej"
+        ],
+        "legal_articles": [
+          "art. 258"
+        ],
+        "document_type": "protokół"
+      }
+    },
+    "ai_model_2": {
+      "model": "content_analyzer",
+      "timestamp": "2025-09-12T03:37:19.348091",
+      "metrics": {
+        "length": 5672,
+        "word_count": 595,
+        "sentence_count": 116,
+        "ocr_quality_score": 95,
+        "content_categories": [
+          "zeznania_świadka",
+          "materiał_dowodowy",
+          "postanowienie_sądu",
+          "wyrok"
+        ],
+        "key_phrases": []
+      },
+      "summary": "{\"BATES_NR\": \"BATES #000003\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"7\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [2/3] [1/3]\", \"Opis_Czynnosci\": \"Protokół czynności procesowej\", \"Opis_Dokumentu\": \"Protokół przesłuchania świadka\", \"Przepisy_Prawne\": \"BRAK\", \"Osoby\": \"Urszulę Mulską, Urszula Mulską - Galwa, Pisma Prokuratury, Urzcdu Skarbowego, Naczelnika Urzędu\", \"Kontekst_Zdarzenia\": \"świadek\", \"Dowody_Na_Stronie\": \"Protokół przesłuchania\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu; Protokół bez sygnatury sprawy\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 7] Uzupełnić datę → sprawdzić oryginał Tom 1 str. 7 | Ustalić sygnaturę → sprawdzić okładkę akt lub protokół wszczęcia\", \"Frazy_do_indeksacji\": \"Urszulę Mulską; Urszula Mulską - Galwa; Pisma Prokuratury; Urzcdu Skarbowego; Naczelnika Urzędu\", \"Tresc_strony\": \"23."
+    },
+    "processing_time": "2025-09-12T03:37:19.349469"
+  },
+  {
+    "document_id": 4,
+    "tom": 1,
+    "strona_pdf": 8,
+    "sygnatura_sprawy": null,
+    "original_length": 5876,
+    "improved_length": 5861,
+    "original_ocr_quality": null,
+    "improved_text": "{\"BATES_NR\": \"BATES #000004\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"8\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Postanowienie procesowe sądu/prokuratury\", \"Opis_Dokumentu\": \"Protokół przesłuchania świadka\", \"Sygnatura_sprawy\": \"RP II 9 2018\", \"Przepisy_Prawne\": \"art. 258 § 1 1 3 k; art. 299 § 1 1 5 k; art. 12 § 1 k; art. 258 § 1 k; art. 34 § 3 k\", \"Osoby\": \"Przestępczości Finansowo-Skarbowej, Piotra Przemysława, Rafała Jerzego, Macieja Bogusława, Joanny Pauliny\", \"Kontekst_Zdarzenia\": \"brak szczególnego kontekstu\", \"Firma_Instytucja\": \"Prokuratura Regionalna\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 8] Uzupełnić datę → sprawdzić oryginał Tom 1 str. 8\", \"Frazy_do_indeksacji\": \"nia 2023; Przestępczości Finansowo-Skarbowej; Piotra Przemysława; Rafała Jerzego; Macieja Bogusława; Joanny Pauliny\", \"Tresc_strony\": \".... Prokuratura Regionalna we Wrocławiu 2 Wydział ds. Przestępczości Finansowo-Skarbowej 50-020 ",
+    "ai_model_1": {
+      "model": "entity_extractor",
+      "timestamp": "2025-09-12T03:37:19.351773",
+      "entities": {
+        "dates": [
+          "sierpnia",
+          "71 33 0680",
+          "2025-09-03"
+        ],
+        "case_numbers": [],
+        "persons": [
+          "Joanny Pauliny",
+          "Prokuratury Regionalnej",
+          "Daniela Pawia",
+          "Piotrowi Janus",
+          "Krzysztofa Rafała",
+          "Rafała Jerzego",
+          "Aleksander Cholewiński",
+          "Olgi Małgorzaty",
+          "Nr Batesa",
+          "Magdaleny Olgi"
+        ],
+        "legal_articles": [
+          "art. 258 § 1 k",
+          "art. 34 § 3 k",
+          "art. 12 § 1 k",
+          "art. 299 § 1",
+          "art. 258",
+          "art. 258 § 1"
+        ],
+        "document_type": "protokół"
+      }
+    },
+    "ai_model_2": {
+      "model": "content_analyzer",
+      "timestamp": "2025-09-12T03:37:19.353945",
+      "metrics": {
+        "length": 5861,
+        "word_count": 594,
+        "sentence_count": 85,
+        "ocr_quality_score": 100,
+        "content_categories": [
+          "przesłuchanie_podejrzanego",
+          "postanowienie_sądu",
+          "wyrok"
+        ],
+        "key_phrases": []
+      },
+      "summary": "{\"BATES_NR\": \"BATES #000004\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"8\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Postanowienie procesowe sądu/prokuratury\", \"Opis_Dokumentu\": \"Protokół przesłuchania świadka\", \"Sygnatura_sprawy\": \"RP II 9 2018\", \"Przepisy_Prawne\": \"art. 34 § 3 k\", \"Osoby\": \"Przestępczości Finansowo-Skarbowej, Piotra Przemysława, Rafała Jerzego, Macieja Bogusława, Joanny Pauliny\", \"Kontekst_Zdarzenia\": \"brak szczególnego kontekstu\", \"Firma_Instytucja\": \"Prokuratura Regionalna\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 8] Uzupełnić datę → sprawdzić oryginał Tom 1 str."
+    },
+    "processing_time": "2025-09-12T03:37:19.355341"
+  },
+  {
+    "document_id": 5,
+    "tom": 1,
+    "strona_pdf": 9,
+    "sygnatura_sprawy": null,
+    "original_length": 5660,
+    "improved_length": 5640,
+    "original_ocr_quality": null,
+    "improved_text": "{\"BATES_NR\": \"BATES #000005\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"9\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Dokument w aktach sprawy\", \"Opis_Dokumentu\": \"Protokół przesłuchania: oraz kopia pisma\", \"Przepisy_Prawne\": \"art. 258 § 1 k\", \"Osoby\": \"oraz kopia pisma\", \"Kontekst_Zdarzenia\": \"świadek\", \"Dowody_Na_Stronie\": \"Protokół przesłuchania\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu; Protokół bez sygnatury sprawy\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 9] Uzupełnić datę → sprawdzić oryginał Tom 1 str. 9 | Ustalić sygnaturę → sprawdzić okładkę akt lub protokół wszczęcia\", \"Frazy_do_indeksacji\": \"oraz kopia pisma\", \"Tresc_strony\": \"9 2ol8 materiały dotyczące podejrzanycƧ ylączyć z ak.1 śledztwa RP Il ƨ s. f: ł. Jerzego Radziszewskiego, Maciej Piotra Przemysława Ʃanusa, a a ƪ Kulok Joanny Pauliny Wasilewski/ Doƫuslawa SierakowsƬieƭ_o, MaƮ nƯưJƱiuk, Mariana Grochowskiego, DaniefƲ Olgi MalgoI 7:8ty. Markiewicz, M M.. J nus Macieja Stanisława Koste",
+    "ai_model_1": {
+      "model": "entity_extractor",
+      "timestamp": "2025-09-12T03:37:19.357577",
+      "entities": {
+        "dates": [
+          "2025-09-03",
+          "71 33 0680",
+          "27 06 2018",
+          "20.09.2016"
+        ],
+        "case_numbers": [],
+        "persons": [
+          "Prokuratury Regionalnej",
+          "Jerzego Radziszewskiego",
+          "Piotrowi Janus",
+          "Kulok Joanny",
+          "Krzysztofa Rafała",
+          "Kosteckiego Pawia",
+          "Nr Batesa",
+          "Marcina Wiecheć",
+          "Maciej Piotra",
+          "Magdaleny Olgi"
+        ],
+        "legal_articles": [
+          "art. 258 § 1 k",
+          "art. 258",
+          "art. 258 § 1 k.k."
+        ],
+        "document_type": "protokół"
+      }
+    },
+    "ai_model_2": {
+      "model": "content_analyzer",
+      "timestamp": "2025-09-12T03:37:19.359667",
+      "metrics": {
+        "length": 5640,
+        "word_count": 619,
+        "sentence_count": 92,
+        "ocr_quality_score": 100,
+        "content_categories": [
+          "zeznania_świadka",
+          "przesłuchanie_podejrzanego",
+          "materiał_dowodowy",
+          "postanowienie_sądu",
+          "wyrok"
+        ],
+        "key_phrases": []
+      },
+      "summary": "{\"BATES_NR\": \"BATES #000005\", \"Tom\": \"1\", \"Strona_Fizyczna_PDF\": \"9\", \"Charakter_czynnosci\": \"PROTOKÓŁ_PRZESŁUCHANIA_ŚWIADKA [1/3]\", \"Opis_Czynnosci\": \"Dokument w aktach sprawy\", \"Opis_Dokumentu\": \"Protokół przesłuchania: oraz kopia pisma\", \"Przepisy_Prawne\": \"art. 258 § 1 k\", \"Osoby\": \"oraz kopia pisma\", \"Kontekst_Zdarzenia\": \"świadek\", \"Dowody_Na_Stronie\": \"Protokół przesłuchania\", \"Nieścisłości_I_Błędy\": \"Brak daty dokumentu; Protokół bez sygnatury sprawy\", \"Zalecenia_naprawcze\": \"[Tom 1 str. 9] Uzupełnić datę → sprawdzić oryginał Tom 1 str."
+    },
+    "processing_time": "2025-09-12T03:37:19.361019"
+  }
+]
